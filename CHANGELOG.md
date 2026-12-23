@@ -3,6 +3,15 @@
 All notable changes to `@agreely/cli` are documented here. This project adheres
 to [Semantic Versioning](https://semver.org/).
 
+## 0.7.1 - 2026-12-23
+
+Requires `@agreely/sdk` `^0.8.1`.
+
+### Changed
+
+- Dependency update: `@agreely/sdk` 0.8.1 and its optional `undici` 6.29.2. No command,
+  output or exit code changes.
+
 ## 0.7.0 - 2026-10-30
 
 Requires `@agreely/sdk` `^0.8.0`.
